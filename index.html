@@ -1,0 +1,30 @@
+<html>
+<head>
+  <meta charset="ut-8">
+  <title>Espacio 2- Bastones de dulce y cubos</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+  	<!-- Cielo rosa pastel y plano gris suave -->
+  	<a-sky color="#FFE0E6"></a-sky>
+  	<a-plane position="0 0 -4" rotation="-90 0 0" width="20" height="20" color="#D7CCC8"></a-plane>
+
+  	<!-- Modelado propio: bastones de dulce -->
+  	<a-entity gltf-model="figura2.glb" position="0 0 -4" rotation="0 0 0" scale="0.5 0.5 0.5"></a-entity>
+
+  	<!-- Cubos blanco y rojo a la izquierda de los bastones de dulce -->
+  	<a-box position="-0.8 0.225 -3.4" width="0.45" height="0.45" depth="0.45" rotation="0 25 0" color="#E53935"></a-box>
+  	<a-box position="-1.85 0.35 -4.2" width="0.7" height="0.7" depth="0.7" rotation="0 45 0" color="#FFFFFF"></a-box>
+
+  	<!-- Cubos blanco y rojo a la derecha de los bastones de dulce -->
+  	<a-box position="0.8 0.225 -3.4" width="0.45" height="0.45" depth="0.45" rotation="0 -25 0" color="#E53935"></a-box>
+  	<a-box position="1.85 0.35 -4.2" width="0.7" height="0.7" depth="0.7" rotation="0 -45 0" color="#FFFFFF"></a-box>
+
+  	<!-- Cubos blanco y rojo arriba de los bastones de ducle -->
+  	<a-box position="-1.1 2.5 -3.8" width="0.45" height="0.45" depth="0.45" rotation="35 45 0" color="#E53935"></a-box>
+  	<a-box position="0 2.65 -3.8" width="0.7" height="0.7" depth="0.7" rotation="30 0 0" color="#FFFFFF"></a-box>
+  	<a-box position="1.1 2.5 -3.8" width="0.45" height="0.45" depth="0.45" rotation="35 -45 0" color="#E53935"></a-box>
+  </a-scene>
+ </body>
+ </html>
